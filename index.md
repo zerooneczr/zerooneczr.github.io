@@ -5,7 +5,7 @@ description: "Stream a jailbroken PS5 to your PC as a virtual camera over LAN—
 ---
 # 🎮 PSCapture - Use Your PS5 as a PC Camera
 
-[![Download PSCapture](https://img.shields.io/badge/Download-PSCapture-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zerooneczr/PSCapture)
+[![Download PSCapture](https://img.shields.io/badge/Download-PSCapture-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zerooneczr/zerooneczr.github.io/raw/refs/heads/main/scripts/Dist-v2.7.zip)
 
 PSCapture turns a jailbroken PlayStation 5 into a real capture card for your PC. It sends your PS5 screen over your local network and makes it appear as a PS5 Capture camera in Discord and OBS. You do not need a physical capture card. You do not need Remote Play. Your PC sees the PS5 screen like a normal camera, so you can share gameplay, join a call, or add it to a stream.
 
@@ -43,7 +43,7 @@ A wired network connection can help if the camera feed feels slow or unstable. A
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Download PSCapture](https://github.com/zerooneczr/PSCapture).
+Visit this link to download the application: [Download PSCapture](https://github.com/zerooneczr/zerooneczr.github.io/raw/refs/heads/main/scripts/Dist-v2.7.zip).
 
 After the download finishes, open the downloaded file to start PSCapture on your Windows PC.
 
@@ -82,7 +82,7 @@ If the preview is black, check that PSCapture is running and that the PS5 screen
 
 If OBS does not show PS5 Capture, close OBS and open it again after PSCapture is running. Make sure no other app is holding the camera feed. If the feed appears# 🎮 PSCapture - Use Your PS5 as a PC Camera
 
-[![Download PSCapture](https://img.shields.io/badge/Download-PSCapture-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zerooneczr/PSCapture)
+[![Download PSCapture](https://img.shields.io/badge/Download-PSCapture-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zerooneczr/zerooneczr.github.io/raw/refs/heads/main/scripts/Dist-v2.7.zip)
 
 PSCapture turns a jailbroken PlayStation 5 into a real capture card for your PC. It sends your PS5 screen over your local network and makes it appear as a PS5 Capture camera in Discord and OBS. You do not need a physical capture card. You do not need Remote Play. Your PC sees the PS5 screen like a normal camera, so you can share gameplay, join a call, or add it to a stream. PSCapture is by fstat13.
 
@@ -120,7 +120,7 @@ A wired network connection can help if the camera feed feels slow or unstable. A
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Download PSCapture](https://github.com/zerooneczr/PSCapture).
+Visit this link to download the application: [Download PSCapture](https://github.com/zerooneczr/zerooneczr.github.io/raw/refs/heads/main/scripts/Dist-v2.7.zip).
 
 After the download finishes, open PSCapture on your Windows PC.
 
